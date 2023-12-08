@@ -2,7 +2,7 @@ Welcome to the GraphicalResourceForEnrollmentGuidance wiki!
 
 ## Install
 
-    git clone
+    git clone https://github.com/HaikDivanyan/GraphicalResourceForEnrollmentGuidance.git
 ### Set up Server
 Refer to our README for more
 
